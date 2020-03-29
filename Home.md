@@ -2,7 +2,7 @@
 Here is the planning for the mechanics and features of MirrorKnight
 ***
 ### Table of Contents
-1. Player
+1. [Player](https://github.com/mcprog/MirrorKnight/wiki/Player)
 2. Attacks
 3. Defense
 4. Puzzles
